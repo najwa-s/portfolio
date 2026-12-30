@@ -2,248 +2,254 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="style.css" >
-    <link rel="stylesheet" href="mediaqueries.css" >
-    
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <meta name="description" content="Najwa Sougrati: Master's student in Computer Science (Applied AI) at the University of Ottawa. Machine learning, AI-generated media detection, LLMs for software engineering.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mediaqueries.css">
+    <title>Najwa Sougrati | ML &amp; Software Developer</title>
 </head>
 <body>
-    <nav id="desktop-nav"> 
-        <div class="logo"> Najwa Sougrati</div>
+    <nav id="desktop-nav">
+        <div class="logo">Najwa Sougrati</div>
         <div>
             <ul class="nav-links">
-                <li><a href="#about"> About </a>  </li>  
-                <li><a href="#experience">Experience</a> </li> 
-                <li><a href="#projects">Projects</a> </li> 
-                <li><a href="#contact">Contact</a>  </li>  
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
     </nav>
 
     <nav id="hamburger-nav">
-        <div class="logo"> Najwa Sougrati</div>
+        <div class="logo">Najwa Sougrati</div>
         <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
-        <span> </span>
-        <span> </span>
-        <span> </span>
-        </div>
-        <div class="menu-links">
-                <li><a href="#about" onclick="toggleMenu()"> About </a>  </li>  
-                <li><a href="#experience" onclick="toggleMenu()">Experience</a> </li> 
-                <li><a href="#projects" onclick="toggleMenu()">Projects</a> </li> 
-                <li><a href="#contact" onclick="toggleMenu()">Contact</a>  </li>  
-        </div>
-
-           
+            <div class="hamburger-icon" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="menu-links">
+                <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                <li><a href="#experience" onclick="toggleMenu()">Skills</a></li>
+                <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+            </ul>
         </div>
     </nav>
-    <section id="profile" >
+
+    <section id="profile">
         <div class="section__pic-container">
-            <img src="./assets/profile-pic.png" alt="Najwa Sougrati Picture">
+            <img src="./assets/profile-pic.png" alt="Najwa Sougrati">
         </div>
         <div class="section__text">
-            <p class="section__text__p1"> Hello ! I'm</p>
-            <h1 class="title"> Najwa Sougrati <span class="wave"> 👋 </span></h1>
-            <p class="section__text__p2"> Software developer</p>
+            <p class="section__text__p1">Hello! I'm</p>
+            <h1 class="title">Najwa Sougrati <span class="wave">👋</span></h1>
+            <p class="section__text__p2">ML &amp; Software Developer</p>
+            <p class="section__text__p3">MCS student in Applied AI at the University of Ottawa</p>
             <div class="btn-container">
-                <button class="btn btn-color-2" onclick="window.open('./assets/ResumeNajwaS.pdf')"> download CV </button>
-                <button class="btn btn-color-1" onclick="location.href='./#contact'"> Contact Info </button>
+                <button class="btn btn-color-2" onclick="window.open('./assets/ResumeNajwaS.pdf')">Download CV</button>
+                <button class="btn btn-color-1" onclick="location.href='./#contact'">Contact Info</button>
             </div>
             <div id="socials-container">
-                <img src="./assets/linkedin.png" alt="My Linkedin Profile" class="icon" onclick="location.href=`https://www.linkedin.com/in/najwa-sougrati`">
+                <a href="https://www.linkedin.com/in/najwa-sougrati" target="_blank" rel="noopener"><img src="./assets/linkedin.png" alt="My LinkedIn profile" class="icon"></a>
+                <a href="https://github.com/najwa-s" target="_blank" rel="noopener"><img src="./assets/github.png" alt="My GitHub profile" class="icon"></a>
             </div>
-        </div>
-        
         </div>
     </section>
+
     <section id="about">
-        <p class="section__text__p1"> Get to know More</p>
-        <h1 class="title"> About Me</h1>
+        <p class="section__text__p1">Get to know more</p>
+        <h1 class="title">About Me</h1>
         <div class="section-container">
             <div class="section__pic-container">
-
-                <img src="./assets/about-pic.png" alt="profile picture" class="about-pic">
+                <img src="./assets/about-pic.png" alt="Najwa Sougrati" class="about-pic">
             </div>
-                <div class="about-details-container">
-                    <div class="about-containers">
-                        <div class="details-container">
-                            <img src="./assets/experience.png"  alt="experience icon" class="icon">
-                            <h3> Experience </h3>
-                            <p> <strong>Web Developer</strong>  <br/> Vallourec services Center </p>
-                            <br/>
-                            <p> <strong> Deputy Returning Officer </strong> <br/> Elections Ontario</p>
-                            <br/> 
-                            <p>  <strong>Store Lead </strong><br/> Aurelius </p>
-                        </div>
-                        <div class="details-container">
-                            <img src="./assets/education.png"  alt="education icon" class="icon">
-                            <h3> Education </h3> <br/>
-                            <p> <strong>  Bachelor's Degree  </strong> <br/> Computer Science </p><br/>
-                            <p> <strong> Certificate </strong> <br/>Quantum Computing </p>
-                        </div>    
+            <div class="about-details-container">
+                <div class="about-containers">
+                    <div class="details-container">
+                        <img src="./assets/experience.png" alt="experience icon" class="icon">
+                        <h3>Experience</h3>
+                        <p><strong>Research, Sedna Lab</strong><br>University of Ottawa</p>
+                        <p><strong>Teaching Assistant, CSI2110</strong><br>University of Ottawa</p>
+                        <p><strong>Web Developer Intern</strong><br>Vallourec Services Center</p>
                     </div>
-                    <div class="text-container">
-                        <p> Hi, I’m Najwa! A Computer Science grad from France now exploring Canada. I love building projects, solving problems, and learning by doing—whether it’s coding, automating tasks, or trying something completely new. Every project teaches me a little more about creativity, persistence, and curiosity, and I’m excited for the next adventure in tech.</p>
+                    <div class="details-container">
+                        <img src="./assets/education.png" alt="education icon" class="icon">
+                        <h3>Education</h3>
+                        <p><strong>Master of Computer Science</strong><br>Applied AI, University of Ottawa</p>
+                        <p><strong>B.Sc. Computer Science</strong><br>University of Lille, France</p>
+                        <p><strong>Certificate</strong><br>Quantum Computing</p>
                     </div>
                 </div>
+                <div class="text-container">
+                    <p>Hi, I'm Najwa! I'm a Master's student in Computer Science (Applied AI) at the University of Ottawa, and I care about how reliable AI systems really are. I run deep learning experiments in PyTorch on vision and video tasks, like testing what AI-generated video detectors actually rely on. I also evaluate LLMs on software engineering tasks. In the Sedna Lab, I support research on testing autonomous driving systems, and I'm a TA for Data Structures and Algorithms. Before AI, I built web apps, and I still love learning by building. Formula 1 is my favourite excuse for a data project. Bilingual in English and French.</p>
+                </div>
             </div>
-            <img  src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'">
-        
-
+        </div>
+        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'">
     </section>
 
     <section id="experience">
-        <p class="section__text__p1"> Explore My </p>
-        <h1 class="title"> Experience</h1>
+        <p class="section__text__p1">Explore my</p>
+        <h1 class="title">Skills</h1>
         <div class="experience-details-container">
             <div class="about-containers">
                 <div class="details-container">
-                    <h2 class="experience-sub-title"> FRONT-END developement</h2>
-                    <div class="article-container">
-                        <article>
-                            <img src="./assets/checkmark.png" alt="experience icon" class="icon">
-                            <div>
-                                <h3>HTML</h3>
-                                <p> Experienced</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" alt="experience icon" class="icon">
-                            <div>
-                                <h3>CSS</h3>
-                                <p> Experienced</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" alt="experience icon" class="icon">
-                            <div>
-                                <h3>REACT</h3>
-                                <p> intermediate</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" alt="experience icon" class="icon">
-                            <div>
-                                <h3>Javascript</h3>
-                                <p> intermediate</p>
-                            </div>
-                        </article>
-                    </div>
+                    <h2 class="experience-sub-title">Machine Learning</h2>
+                    <ul class="skill-list">
+                        <li>Python</li>
+                        <li>PyTorch</li>
+                        <li>scikit-learn</li>
+                        <li>Hugging Face</li>
+                        <li>CNNs, ResNet, ConvNeXt</li>
+                        <li>ViT &amp; attention</li>
+                        <li>Transfer learning</li>
+                        <li>Jupyter</li>
+                    </ul>
                 </div>
                 <div class="details-container">
-                    <h2 class="experience-sub-title"> BACK-END developement</h2>
-                    <div class="article-container">
-                        <article>
-                            <img src="./assets/checkmark.png" alt="experience icon" class="icon">
-                            <div>
-                                <h3>PostgreSQL</h3>
-                                <p> Experienced</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" alt="experience icon" class="icon">
-                            <div>
-                                <h3>NodeJS</h3>
-                                <p> Experienced</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" alt="experience icon" class="icon">
-                            <div>
-                                <h3>expressJs</h3>
-                                <p> intermediate</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" alt="experience icon" class="icon">
-                            <div>
-                                <h3>GIT</h3>
-                                <p> Experienced</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" alt="experience icon" class="icon">
-                            <div>
-                                <h3>Python</h3>
-                                <p> Experienced</p>
-                            </div>
-                        </article>
-                        
-                    </div>
-
+                    <h2 class="experience-sub-title">LLMs &amp; Experiments</h2>
+                    <ul class="skill-list">
+                        <li>Prompt engineering</li>
+                        <li>Open-source LLMs</li>
+                        <li>LLM evaluation</li>
+                        <li>Ablation studies</li>
+                        <li>AP / mAP</li>
+                        <li>Class imbalance</li>
+                        <li>Shell scripting</li>
+                        <li>Linux</li>
+                    </ul>
+                </div>
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Software &amp; Data</h2>
+                    <ul class="skill-list">
+                        <li>Java</li>
+                        <li>JavaScript &amp; React</li>
+                        <li>Node.js &amp; Express</li>
+                        <li>Django</li>
+                        <li>SQL &amp; PostgreSQL</li>
+                        <li>MongoDB</li>
+                        <li>Git &amp; CI/CD</li>
+                        <li>Microsoft Azure</li>
+                    </ul>
                 </div>
             </div>
         </div>
-        <img  src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#projects'">
-
+        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#projects'">
     </section>
+
     <section id="projects">
-        <p class="section__text__p1"> Browse My recent </p>
-        <h1 class="title"> Projects</h1>
-       
-        <div class="experience-details-container">
-            <div class="about-containers">
-            <div class="details-container color-container">
-                <div class="article-container">
-                    <img src="./assets/project-1.png" alt="Project 1" class="project-img">
+        <p class="section__text__p1">Browse my recent</p>
+        <h1 class="title">Projects</h1>
+
+        <h2 class="projects-group-title">Machine Learning &amp; Research</h2>
+        <div class="project-grid">
+            <article class="project-card">
+                <img src="./assets/project-d3.svg" alt="Video frames under a magnifying glass" class="project-img">
+                <div class="project-body">
+                    <h3 class="project-title">AI-Generated Video Detection: D3 Ablation Study</h3>
+                    <p>Does the training-free D3 detector need its pre-trained visual encoder? We compared 5 encoder setups (pre-trained XCLIP-B/16 and ResNet-18, random ResNet-18 and ViT-B/16, a random linear projection), with the random ones run on 3 seeds, and evaluated on the 10 subsets of GenVideo-Val with AP and mAP.</p>
+                    <ul class="tags"><li>PyTorch</li><li>Video</li><li>Ablation</li><li>Team project</li></ul>
                 </div>
-                <h2 class="experience-sub-title project-title"> Chat App</h2>
-                <p>A real-time messaging application built with Node.js and MongoDB. It offers user authentication, private and group chats, and a responsive interface for seamless communication across devices.</p>
-            </div>
-            <div class="details-container color-container">
-                <div class="article-container">
-                    <img src="./assets/project-2.png" alt="Project 2" class="project-img">
+            </article>
+
+            <article class="project-card">
+                <img src="./assets/project-sonar.svg" alt="Code with a repair wrench" class="project-img">
+                <div class="project-body">
+                    <h3 class="project-title">LLM Repair of SonarQube Code Quality Issues</h3>
+                    <p>Reproduced the baseline of a published LLM code-repair study on 700 issue groups, then applied the same method to new Python and Java repositories. I led the evaluation: the results schema, the metrics and the output validation.</p>
+                    <ul class="tags"><li>LLMs</li><li>SonarQube</li><li>Evaluation</li><li>Team of 3</li></ul>
                 </div>
-                <h2 class="experience-sub-title project-title"> E-commerce</h2>
-                <p>A customizable e-commerce website built with Django and Python, featuring secure user authentication, a product catalog, a shopping cart, and seamless payment integration. Designed to deliver a smooth and scalable online shopping experience.</p>
-            </div>
-            <div class="details-container color-container">
-                <div class="article-container">
-                    <img src="./assets/project-3.png" alt="Project 3" class="project-img" id="projet3">
+            </article>
+
+            <article class="project-card">
+                <img src="./assets/project-gtsrb.svg" alt="Traffic sign inside a bounding box" class="project-img">
+                <div class="project-body">
+                    <h3 class="project-title">Traffic Sign Classification &amp; Localization</h3>
+                    <p>A ConvNeXt-Tiny model with self- and cross-attention that classifies German traffic signs (GTSRB) and predicts their bounding boxes in one network.</p>
+                    <ul class="tags"><li>PyTorch</li><li>ConvNeXt</li><li>Attention</li><li>Computer vision</li></ul>
                 </div>
-                <h2 class="experience-sub-title project-title">  Expense Tracker App</h2>
-                <p> An app to track personal or business expenses, with features like expense categorization, monthly budgeting, charts for visual representation, and export functionality.</p>
-            </div>
-            <div class="details-container color-container">
-                <div class="article-container">
-                    <img src="./assets/Project-4.png" alt="Project 4" class="project-img">
+            </article>
+
+            <article class="project-card">
+                <img src="./assets/project-pure.svg" alt="Document with highlighted requirement lines" class="project-img">
+                <div class="project-body">
+                    <h3 class="project-title">Requirements Classification with LLMs</h3>
+                    <p>Separating requirements from non-requirements in real software documents (PURE dataset) using prompt engineering with an open-source LLM.</p>
+                    <ul class="tags"><li>NLP</li><li>Prompt engineering</li><li>Open-source LLM</li></ul>
                 </div>
-                <h2 class="experience-sub-title project-title"> F1 Analysis </h2>
-                <p>This project uses Python and FastF1 to analyze and visualize Formula 1 racing data. It explores telemetry, lap times, and race strategies to highlight driver performance and team decisions. Built with a modular, Agile approach, it features data collection, preprocessing, and clear visualizations—combining my passion for F1 with hands-on skills in Python and data analysis.</p>
-            </div>
+            </article>
+
+            <article class="project-card">
+                <img src="./assets/Project-4.png" alt="F1 Analysis logo" class="project-img project-img-dark">
+                <div class="project-body">
+                    <h3 class="project-title">F1 Analysis</h3>
+                    <p>Python and FastF1 analysis of Formula 1 races: telemetry, lap times, tire strategy and DRS usage, with clear visualizations. A modular project that mixes my passion for F1 with data analysis.</p>
+                    <ul class="tags"><li>Python</li><li>FastF1</li><li>Data viz</li></ul>
+                    <a class="project-link" href="https://github.com/najwa-s/F1" target="_blank" rel="noopener">View on GitHub →</a>
+                </div>
+            </article>
         </div>
+
+        <h2 class="projects-group-title">Web Development</h2>
+        <div class="project-grid project-grid-small">
+            <article class="project-card">
+                <img src="./assets/project-1.png" alt="Chat app screenshot" class="project-img">
+                <div class="project-body">
+                    <h3 class="project-title">Chat App</h3>
+                    <p>Real-time messaging with Node.js and MongoDB: user authentication, private and group chats, responsive interface.</p>
+                </div>
+            </article>
+            <article class="project-card">
+                <img src="./assets/project-2.png" alt="E-commerce site screenshot" class="project-img">
+                <div class="project-body">
+                    <h3 class="project-title">E-commerce</h3>
+                    <p>Django and Python store with secure authentication, a product catalog, a shopping cart and payment integration.</p>
+                </div>
+            </article>
+            <article class="project-card">
+                <img src="./assets/project-3.png" alt="Expense tracker screenshot" class="project-img" id="projet3">
+                <div class="project-body">
+                    <h3 class="project-title">Expense Tracker</h3>
+                    <p>Track personal or business expenses with categories, monthly budgets, charts and export.</p>
+                </div>
+            </article>
         </div>
-        <img  src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#contact'">
+        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#contact'">
     </section>
+
     <section id="contact">
-        <p class="section__text__p1"> Get in touch </p>
-        <h1 class="title"> Contact me</h1>
+        <p class="section__text__p1">Get in touch</p>
+        <h1 class="title">Contact me</h1>
         <div class="contact-info-upper-container">
             <div class="contact-info-container">
                 <img src="assets/email.png" alt="email icon" class="icon contact-icon email-icon">
-                <p><a href="mailto:najwa.sougrati@gmail.com"> najwa.sougrati@gmail.com</a></p>
+                <p><a href="mailto:najwa.sougrati@gmail.com">najwa.sougrati@gmail.com</a></p>
             </div>
             <div class="contact-info-container">
-                <img src="assets/linkedin.png" alt="Linkedin icon" class="icon contact-icon">
-                <p><a href="https://www.linkedin.com/in/najwa-sougrati">Linkedin</a></p>
+                <img src="assets/linkedin.png" alt="LinkedIn icon" class="icon contact-icon">
+                <p><a href="https://www.linkedin.com/in/najwa-sougrati" target="_blank" rel="noopener">LinkedIn</a></p>
+            </div>
+            <div class="contact-info-container">
+                <img src="assets/github.png" alt="GitHub icon" class="icon contact-icon">
+                <p><a href="https://github.com/najwa-s" target="_blank" rel="noopener">GitHub</a></p>
             </div>
         </div>
     </section>
+
     <footer>
         <nav>
             <div class="nav-links-container">
                 <ul class="nav-links">
-                    <li><a href="#about"> About </a>  </li>  
-                    <li><a href="#experience">Experience</a> </li> 
-                    <li><a href="#projects">Projects</a> </li> 
-                    <li><a href="#contact">Contact</a>  </li>  
-                    <!-- <li><a href="#Volunteer">Volunteering</a>  </li>   -->
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
             </div>
         </nav>
-        <p>   </p>
+        <p>© 2026 Najwa Sougrati</p>
     </footer>
     <script src="script.js"></script>
 </body>

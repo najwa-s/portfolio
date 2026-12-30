@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" role="img" aria-label="Code with a repair wrench">
+  <rect width="600" height="300" fill="#353535"/>
+  <rect x="80" y="50" width="300" height="200" rx="14" fill="none" stroke="#fafafa" stroke-width="4"/>
+  <g stroke-width="10" stroke-linecap="round">
+    <line x1="110" y1="90" x2="230" y2="90" stroke="#fafafa"/>
+    <line x1="130" y1="120" x2="300" y2="120" stroke="#fafafa" opacity="0.6"/>
+    <line x1="130" y1="150" x2="260" y2="150" stroke="#e5534b"/>
+    <line x1="130" y1="180" x2="320" y2="180" stroke="#fafafa" opacity="0.6"/>
+    <line x1="110" y1="210" x2="200" y2="210" stroke="#fafafa"/>
+  </g>
+  <g transform="translate(430 150) rotate(-40)">
+    <rect x="-12" y="-10" width="24" height="120" rx="10" fill="#f2b13c"/>
+    <path d="M-38 -60 a40 40 0 1 0 76 0 l-14 0 l0 28 l-48 0 l0 -28 z" fill="#f2b13c"/>
+  </g>
+</svg>

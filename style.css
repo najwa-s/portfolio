@@ -374,6 +374,144 @@ PROJECT */
 }
 
 
+/* PROFILE ADDITIONS */
+
+.section__text__p3{
+    font-weight: 400 !important;
+    margin-bottom: 1.5rem;
+}
+
+#socials-container a:hover{
+    text-decoration: none;
+}
+
+/* ABOUT ADDITIONS */
+
+.details-container p{
+    margin-top: 0.75rem;
+}
+
+.details-container h3{
+    margin-top: 0.25rem;
+}
+
+/* SKILLS */
+
+.skill-list{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem;
+}
+
+.skill-list li{
+    padding: 0.4rem 0.9rem;
+    border: rgb(163, 163, 163) 0.1rem solid;
+    border-radius: 2rem;
+    color: rgb(53, 53, 53);
+    font-size: 0.95rem;
+}
+
+/* PROJECT GRID */
+
+.projects-group-title{
+    color: rgb(85, 85, 85);
+    font-weight: 600;
+    font-size: 1.5rem;
+    margin: 3rem 0 1.5rem;
+}
+
+.project-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.project-card{
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    gap: 0;
+    justify-content: flex-start;
+    background: rgb(250, 250, 250);
+    border: rgb(163, 163, 163) 0.1rem solid;
+    border-radius: 2rem;
+    overflow: hidden;
+    transition: transform 300ms ease, box-shadow 300ms ease;
+}
+
+.project-card:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+.project-card .project-img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 0;
+    display: block;
+}
+
+.project-card .project-img-dark{
+    object-fit: contain;
+    background: black;
+}
+
+.project-body{
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    flex: 1;
+}
+
+.project-card .project-title{
+    margin: 0;
+    font-size: 1.2rem;
+    color: black;
+}
+
+.project-body p{
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.tags{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: auto;
+}
+
+.tags li{
+    font-size: 0.8rem;
+    padding: 0.2rem 0.7rem;
+    border-radius: 1rem;
+    background: rgb(235, 235, 235);
+    color: rgb(53, 53, 53);
+}
+
+.project-link{
+    font-weight: 600;
+    align-self: flex-start;
+}
+
+.project-grid-small .project-img{
+    height: 160px;
+}
+
+#projects{
+    height: fit-content;
+    padding-bottom: 6rem;
+}
+
+#projects .arrow{
+    bottom: 1rem;
+}
+
 /* CONTACT */
 
 #contact{

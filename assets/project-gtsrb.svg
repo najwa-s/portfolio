@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" role="img" aria-label="Traffic sign inside a bounding box">
+  <rect width="600" height="300" fill="#353535"/>
+  <rect x="200" y="40" width="200" height="200" fill="none" stroke="#f2b13c" stroke-width="5" stroke-dasharray="16 10"/>
+  <rect x="200" y="14" width="150" height="26" fill="#f2b13c"/>
+  <text x="210" y="33" font-family="Poppins, Arial, sans-serif" font-size="17" font-weight="600" fill="#353535">stop · 0.97</text>
+  <polygon points="262,70 338,70 380,112 380,168 338,210 262,210 220,168 220,112" fill="#e5534b" stroke="#fafafa" stroke-width="6"/>
+  <text x="300" y="150" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="700" fill="#fafafa">STOP</text>
+</svg>
